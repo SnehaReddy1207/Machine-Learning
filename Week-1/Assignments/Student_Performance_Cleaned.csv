@@ -1,0 +1,101 @@
+Student_ID,Age,Gender,Department,Attendance_Percentage,Study_Hours_Per_Day,Previous_Semester_Score,Placement_Status
+S001,18.0,Female,ECE,90.0,6.5,61.6,Not Placed
+S002,23.0,Female,Mechanical,98.7,1.9,95.5,Not Placed
+S003,22.0,Male,CSE,77.5,4.800000000000001,88.0,Not Placed
+S004,21.0,Male,Mechanical,61.5,4.6,51.1,Placed
+S005,21.0,Male,EEE,55.6,7.0,99.8,Placed
+S006,24.0,Male,CSE,65.3,4.2,93.4,Not Placed
+S007,18.0,Female,ECE,60.9,3.7,60.6,Placed
+S008,22.0,Male,EEE,85.5,5.5,91.0,Not Placed
+S009,19.0,Female,ECE,76.0,2.9,50.9,Placed
+S010,18.0,Female,CSE,77.8,2.0,100.0,Placed
+S011,21.0,Male,IT,86.2,4.3,81.6,Placed
+S012,24.0,Female,IT,81.2,3.9,73.1,Not Placed
+S013,23.0,Male,CSE,64.0,2.6,50.0,Placed
+S014,23.0,Male,ECE,91.2,3.6,94.3,Placed
+S015,23.0,Female,ECE,87.2,3.6,46.6,Placed
+S016,23.0,Male,IT,88.3,3.3,58.2,Placed
+S017,21.0,Male,IT,60.9,3.7,52.9,Placed
+S018,21.0,Female,IT,60.6,5.8,87.7,Not Placed
+S019,23.0,Female,Mechanical,96.7,3.1,55.9,Placed
+S020,21.0,Female,IT,72.9,7.6,95.1,Not Placed
+S021,21.0,Female,ECE,68.5,7.4,81.1,Not Placed
+S022,20.0,Female,CSE,76.0,4.4,47.0,Placed
+S023,19.0,Male,IT,84.8,3.3,45.3,Placed
+S024,24.0,Female,Mechanical,98.0,4.7,47.8,Not Placed
+S025,23.0,Female,Mechanical,67.9,6.9,78.3,Placed
+S026,22.0,Female,Mechanical,96.6,5.6,89.1,Placed
+S027,20.0,Female,ECE,56.1,6.6,58.1,Not Placed
+S028,23.0,Male,CSE,80.0,4.7,91.7,Not Placed
+S029,21.0,Male,CSE,83.5,5.4,48.1,Not Placed
+S030,21.0,Male,EEE,59.8,4.800000000000001,89.1,Placed
+S031,21.0,Male,EEE,61.3,6.1,96.0,Not Placed
+S032,19.0,Female,ECE,73.9,2.4,87.5,Not Placed
+S033,18.0,Male,ECE,98.5,5.9,83.4,Placed
+S034,21.0,Female,Mechanical,81.8,7.0,91.1,Not Placed
+S035,24.0,Female,EEE,97.0,1.9,47.2,Placed
+S036,18.0,Female,Mechanical,91.2,5.3,73.1,Placed
+S037,24.0,Male,Mechanical,76.0,1.7,51.9,Placed
+S038,23.0,Female,ECE,90.3,6.1,72.7,Placed
+S039,19.0,Female,ECE,55.8,1.6,86.0,Placed
+S040,21.0,Male,Mechanical,59.9,7.6,79.7,Not Placed
+S041,19.0,Female,IT,92.3,2.0,91.8,Not Placed
+S042,23.0,Male,ECE,90.9,7.7,53.5,Placed
+S043,22.0,Female,IT,65.5,6.6,85.4,Not Placed
+S044,20.0,Female,EEE,78.9,5.2,55.6,Not Placed
+S045,18.0,Female,Mechanical,76.0,6.5,59.9,Placed
+S046,24.0,Male,ECE,94.0,6.6,84.0,Placed
+S047,21.0,Female,Mechanical,82.1,7.6,98.9,Placed
+S048,24.0,Female,Mechanical,73.6,2.8,78.6,Placed
+S049,22.0,Female,CSE,71.8,5.1,48.0,Not Placed
+S050,23.0,Male,CSE,74.2,1.7,78.9,Placed
+S051,23.0,Male,EEE,84.3,5.3,47.3,Placed
+S052,19.0,Male,CSE,94.0,4.800000000000001,93.6,Placed
+S053,20.0,Female,ECE,75.4,5.0,84.0,Placed
+S054,21.0,Male,EEE,66.2,5.0,54.5,Not Placed
+S055,21.0,Male,Mechanical,65.6,4.3,50.0,Placed
+S056,18.0,Male,Mechanical,88.6,4.7,55.1,Placed
+S057,21.0,Female,CSE,91.7,6.3,98.9,Placed
+S058,19.0,Female,Mechanical,59.7,6.6,70.2,Placed
+S059,23.0,Female,CSE,58.0,4.4,88.1,Not Placed
+S060,22.0,Male,IT,81.7,5.2,73.1,Placed
+S061,24.0,Female,Mechanical,61.6,7.5,76.5,Placed
+S062,23.0,Female,Mechanical,92.1,1.8,53.0,Placed
+S063,20.0,Female,ECE,69.0,1.8,97.0,Not Placed
+S064,24.0,Male,Mechanical,76.0,1.6,61.6,Not Placed
+S065,20.0,Female,CSE,96.4,5.6,76.8,Not Placed
+S066,20.0,Male,EEE,62.4,3.9,83.5,Not Placed
+S067,24.0,Male,EEE,67.8,6.4,80.7,Not Placed
+S068,20.0,Male,ECE,61.9,5.7,96.7,Placed
+S069,18.0,Female,CSE,60.2,3.3,53.2,Placed
+S070,21.0,Male,IT,56.0,7.3,73.0,Placed
+S071,23.0,Male,ECE,57.5,6.3,67.2,Placed
+S072,19.0,Male,IT,62.9,2.9,71.1,Not Placed
+S073,21.0,Female,EEE,57.4,3.5,51.6,Placed
+S074,18.0,Female,ECE,81.6,3.2,52.4,Not Placed
+S075,22.0,Female,Mechanical,85.6,2.1,60.3,Not Placed
+S076,21.0,Male,CSE,72.7,2.0,61.8,Placed
+S077,20.0,Female,IT,69.3,7.6,68.5,Not Placed
+S078,19.0,Female,IT,77.7,4.800000000000001,78.6,Not Placed
+S079,21.0,Female,ECE,94.4,3.7,79.9,Not Placed
+S080,22.0,Male,ECE,93.3,6.1,67.6,Placed
+S081,24.0,Female,CSE,57.0,4.9,67.5,Placed
+S082,21.0,Male,Mechanical,63.2,7.6,57.0,Placed
+S083,19.0,Male,Mechanical,65.7,6.5,77.4,Placed
+S084,23.0,Female,Mechanical,66.2,4.4,62.4,Placed
+S085,22.0,Male,CSE,80.7,3.6,47.0,Not Placed
+S086,22.0,Female,CSE,73.7,7.9,68.0,Not Placed
+S087,18.0,Male,CSE,57.2,6.0,71.1,Placed
+S088,20.0,Male,Mechanical,71.8,7.7,57.4,Placed
+S089,23.0,Male,Mechanical,76.0,1.8,76.5,Placed
+S090,23.0,Female,CSE,59.6,7.0,76.1,Placed
+S091,21.0,Male,IT,92.5,5.5,83.6,Not Placed
+S092,23.0,Male,CSE,57.3,1.9,73.1,Placed
+S093,23.0,Male,ECE,96.6,5.1,80.9,Placed
+S094,20.0,Male,EEE,59.5,5.8,62.4,Not Placed
+S095,24.0,Female,IT,93.0,1.1,88.3,Placed
+S096,20.0,Female,Mechanical,95.6,4.2,75.2,Placed
+S097,19.0,Female,CSE,99.1,6.8,68.7,Not Placed
+S098,22.0,Male,CSE,91.1,3.1,79.4,Not Placed
+S099,22.0,Female,ECE,90.1,4.2,64.8,Not Placed
+S100,18.0,Female,ECE,83.9,4.1,73.2,Not Placed
